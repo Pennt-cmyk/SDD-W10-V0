@@ -1,11 +1,3 @@
-"""商業規則層（Service）：系統「該怎麼做」都寫在這裡。
-
-這一層的規矩：
-- 不寫 SQL（交給 repository）。
-- 不直接呼叫 Groq（AI 函式由外面傳進來，叫做 ask_fn）。
-- 不處理畫面。
-- 每個功能都回傳 {"ok": True/False, "message": 給使用者看的話, "data": 其他資料}。
-"""
 import repository as repo
 import ai_parser
 from config import CATEGORIES, LOCATIONS, MAX_CLAIMS_PER_PERSON
